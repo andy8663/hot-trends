@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "weibo": {
+      "enabled": true,
+      "url": "https://weibo.com/ajax/side/hotSearch",
+      "max": 50
+    },
+    "36kr": {
+      "enabled": true,
+      "url": "https://36kr.com/feed",
+      "max": 20
+    }
+  },
+  "output": {
+    "dir": "D:/openclaw/workspace/output",
+    "title_prefix": "AI·大模型",
+    "max_per_section": 10
+  },
+  "bilingual": false,
+  "keywords": [],
+  "exclude_sections": ["综合热点"],
+  "classification": {
+    "ai_kw": ["ai", "大模型", "chatgpt", "gpt", "openai", "deepseek", "智谱", "通义", "文心", "kimi", "月之暗面", "agent", "人工智能", "模型", "奥特曼", "马斯克", "字节", "阿里云", "云计算", "api", "算力", "token"],
+    "finance_kw": ["融资", "上市", "ipo", "投资", "基金", "股价", "市值", "收购", "并购", "估值", "亿美元"],
+    "tech_kw": ["手机", "汽车", "新能源", "电池", "芯片", "半导体", "折叠屏", "机器人", "无人机", "3d打印"]
+  }
+}
